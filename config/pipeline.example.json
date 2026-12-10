@@ -1,0 +1,21 @@
+{
+  "video": {"width": 1080, "height": 1920, "fps": 12, "min_seconds": 2, "max_seconds": 6, "loudness_lufs": -18},
+  "voice": {"primary": "mock-tone", "fallback": "mock-tone", "default_rate": 1.0},
+  "whisper": {"min_recall": 0.75, "model": "mock-transcript", "device": "cpu", "compute_type": "int8"},
+  "autonomy": {
+    "auto_produce": true, "auto_upload_private": false, "produce_days_ahead": 2,
+    "max_productions_per_run": 4, "stage_retries": 3, "max_total_attempts": 6, "daily_time": "09:00"
+  },
+  "pc": {"windows": [["09:00", "17:00"]], "min_minutes_left": {"production": 10, "upload": 2}},
+  "publishing": {
+    "per_day": 2, "timezone": "Europe/Paris", "quota_timezone": "UTC",
+    "min_gap_hours": 4, "lead_minutes": 45, "plan_days_ahead": 2,
+    "windows": ["10:00", "12:00", "15:00", "18:00"], "initial_slots": ["10:00", "15:00"],
+    "measure_after_hours": 72, "min_obs_per_window": 2,
+    "min_uploads_per_quota_day": 1, "max_uploads_per_quota_day": 3
+  },
+  "safety": {
+    "only_upload_to_channel_id": "demo-channel", "default_privacy": "private",
+    "allow_public": false, "allow_scheduled_public": false, "never_modify_or_delete_existing_videos": true
+  }
+}
